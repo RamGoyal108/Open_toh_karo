@@ -90,3 +90,31 @@ body {
   text-align: center;
   font-size: 18px;
 }
+/* Remove the ugly horizontal lines from tree branches */
+.tree ul {
+  padding-top: 20px; 
+  position: relative; 
+  transition: all 0.5s; 
+  list-style: none; /* remove default list bullets */
+}
+
+.tree li {
+  float: left; 
+  text-align: center; 
+  list-style-type: none; 
+  position: relative; 
+  padding: 20px 5px 0 5px; 
+  transition: all 0.5s;
+}
+
+/* Remove connecting lines */
+.tree li::before, 
+.tree li::after {
+  content: ''; 
+  position: absolute; 
+  top: 0; 
+  right: 50%; 
+  border-top: none !important; /* no horizontal line */
+  width: 0; 
+  height: 0;
+}
